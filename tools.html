@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tools · Inclusive Growth Initiative</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="/index.html" class="nav-logo nav-home" aria-label="Home"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a>
+  <ul class="nav-links">
+    <li><a href="/projects.html">Focus Areas</a></li>
+    <li><a href="/tools.html" class="nav-active">Tools</a></li>
+    <li><a href="/about.html">About</a></li>
+    <li><a href="/people.html">People</a></li>
+    <li><a href="/index.html#contact" class="nav-cta">Get Involved</a></li>
+  </ul>
+</nav>
+
+<!-- PAGE HEADER -->
+<section class="page-header tools-header">
+  <div class="page-header-inner">
+    <h1>Tools for <em>Impact</em></h1>
+    <p>Practical instruments built from field research — available for NGOs, practitioners, and partners to deploy in the communities we study.</p>
+  </div>
+  <div class="tools-header-stats">
+    <div class="tools-header-stat">
+      <span class="tools-header-num">3</span>
+      <span class="tools-header-label">Tools in development</span>
+    </div>
+    <div class="tools-header-stat">
+      <span class="tools-header-num">6</span>
+      <span class="tools-header-label">Active projects</span>
+    </div>
+    <div class="tools-header-stat">
+      <span class="tools-header-num">Free</span>
+      <span class="tools-header-label">For eligible NGOs</span>
+    </div>
+  </div>
+</section>
+
+<!-- FILTER BAR -->
+<div class="tools-filter-bar">
+  <div class="tools-filter-inner">
+    <button class="tools-filter-btn active" data-filter="all">All Tools</button>
+    <button class="tools-filter-btn" data-filter="web">Web App</button>
+    <button class="tools-filter-btn" data-filter="spreadsheet">Spreadsheet</button>
+    <button class="tools-filter-btn" data-filter="dashboard">Dashboard</button>
+  </div>
+</div>
+
+<!-- TOOLS GRID -->
+<section class="tools-page">
+  <div class="tools-grid">
+
+    <!-- Tool 1: Web App -->
+    <div class="tool-card" data-type="web">
+      <div class="tool-card-header tool-card-header--signal">
+        <div class="tool-type-icon">🌊</div>
+        <div class="tool-meta-row">
+          <span class="tool-type-badge">Web App</span>
+          <span class="tool-status tool-status--available">
+            <span class="tool-status-dot"></span>Available
+          </span>
+        </div>
+      </div>
+      <div class="tool-card-body">
+        <div class="tool-project-link">Ocean Health &amp; Coral Reef Restoration</div>
+        <h3 class="tool-name">Coral Reef Valuation Calculator</h3>
+        <p class="tool-desc">Estimate the economic value of coral reef restoration sites using standardized blue carbon and biodiversity metrics. Designed for NGOs seeking financing or carbon credit certification.</p>
+        <div class="tool-tags">
+          <span class="tool-tag">Blue Carbon</span>
+          <span class="tool-tag">Valuation</span>
+          <span class="tool-tag">Carbon Credits</span>
+        </div>
+      </div>
+      <div class="tool-card-footer">
+        <div class="tool-footer-meta">
+          <span class="tool-format-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            Browser-based
+          </span>
+          <span class="tool-format-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            Free access
+          </span>
+        </div>
+        <div class="tool-actions">
+          <a href="#" class="btn-tool-primary">Open Tool →</a>
+          <a href="/project.html?id=bluecarbon" class="btn-tool-secondary">View Project</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tool 2: Spreadsheet -->
+    <div class="tool-card" data-type="spreadsheet">
+      <div class="tool-card-header tool-card-header--blueprint">
+        <div class="tool-type-icon">📊</div>
+        <div class="tool-meta-row">
+          <span class="tool-type-badge tool-type-badge--blueprint">Spreadsheet</span>
+          <span class="tool-status tool-status--beta">
+            <span class="tool-status-dot"></span>Beta
+          </span>
+        </div>
+      </div>
+      <div class="tool-card-body">
+        <div class="tool-project-link">Smallholder Dairy Farmer Digital Adoption</div>
+        <h3 class="tool-name">Dairy Farm Productivity Tracker</h3>
+        <p class="tool-desc">A structured Excel template for tracking milk yield, feed costs, veterinary expenses, and digital tool adoption rates across smallholder dairy farms. Includes automated benchmarking charts.</p>
+        <div class="tool-tags">
+          <span class="tool-tag">Agriculture</span>
+          <span class="tool-tag">Productivity</span>
+          <span class="tool-tag">Data Collection</span>
+        </div>
+      </div>
+      <div class="tool-card-footer">
+        <div class="tool-footer-meta">
+          <span class="tool-format-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            .xlsx
+          </span>
+          <span class="tool-format-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download
+          </span>
+        </div>
+        <div class="tool-actions">
+          <a href="#" class="btn-tool-primary">Download →</a>
+          <a href="/project.html?id=dairy" class="btn-tool-secondary">View Project</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tool 3: Dashboard -->
+    <div class="tool-card" data-type="dashboard">
+      <div class="tool-card-header tool-card-header--abyss">
+        <div class="tool-type-icon">📱</div>
+        <div class="tool-meta-row">
+          <span class="tool-type-badge tool-type-badge--light">Dashboard</span>
+          <span class="tool-status tool-status--soon">
+            <span class="tool-status-dot"></span>Coming Soon
+          </span>
+        </div>
+      </div>
+      <div class="tool-card-body">
+        <div class="tool-project-link">Growth of MSMEs</div>
+        <h3 class="tool-name">MSME Growth Diagnostic</h3>
+        <p class="tool-desc">An interactive diagnostic dashboard that helps micro and small business owners identify growth bottlenecks, benchmark against peers, and receive tailored AI-generated recommendations.</p>
+        <div class="tool-tags">
+          <span class="tool-tag">Entrepreneurship</span>
+          <span class="tool-tag">AI</span>
+          <span class="tool-tag">Decision Support</span>
+        </div>
+      </div>
+      <div class="tool-card-footer">
+        <div class="tool-footer-meta">
+          <span class="tool-format-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            Web Dashboard
+          </span>
+          <span class="tool-format-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.18 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16z"/></svg>
+            Request access
+          </span>
+        </div>
+        <div class="tool-actions">
+          <a href="#contact" class="btn-tool-primary btn-tool-primary--muted">Request Access →</a>
+          <a href="/project.html?id=msme" class="btn-tool-secondary">View Project</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Request CTA -->
+  <div class="tools-cta">
+    <div class="tools-cta-inner">
+      <div class="tools-cta-text">
+        <h3>Using one of these tools in the field?</h3>
+        <p>We'd love to hear about your experience. Partner organizations get direct access to the student team behind each tool for training, customization, and ongoing support.</p>
+      </div>
+      <a href="/index.html#contact" class="btn-primary">Get In Touch →</a>
+    </div>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <a href="/index.html" class="footer-logo">InclusiveGrowth</a>
+  <div class="footer-links">
+    <a href="/projects.html">Projects</a>
+    <a href="/tools.html">Tools</a>
+    <a href="/about.html">About</a>
+    <a href="/index.html#contact">Contact</a>
+  </div>
+  <div>USC Marshall School of Business · 2025</div>
+</footer>
+
+<script type="module" src="/src/tools.ts"></script>
+</body>
+</html>
